@@ -1,0 +1,11 @@
+{
+  "cats": [
+    {
+      "id": "original-cat",
+      "name": "Original Cat",
+      "description": "De originele zwart-witte kat met alle 49 frames.",
+      "file": "original-cat.zip",
+      "sha256": "4618a6de0c1d1df34933af0a2f700e4f7aab7b9b54312bf4f3eaaa06cc8bb420"
+    }
+  ]
+}
