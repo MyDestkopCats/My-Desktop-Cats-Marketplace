@@ -2,7 +2,7 @@
   "cats": [
     {
       "id": "original-cat",
-      "name": "Original Cat",
+      "name": "White and Black Cat",
       "description": "The original cat with all animations.",
       "file": "original-cat.zip",
       "sha256": "0b5a1efceaaf0b877cf0bc85885e80de71fc768aa4b2529556eec8a2cf93e213"
