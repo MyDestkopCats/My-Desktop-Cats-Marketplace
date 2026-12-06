@@ -1,19 +1,18 @@
-
 {
   "cats": [
     {
       "id": "original-cat",
       "name": "Original Cat",
-      "description": "De originele zwart-witte kat met alle 49 frames.",
+      "description": "The original cat with all animations.",
       "file": "original-cat.zip",
-      "sha256": "4618a6de0c1d1df34933af0a2f700e4f7aab7b9b54312bf4f3eaaa06cc8bb420"
+      "sha256": "0b5a1efceaaf0b877cf0bc85885e80de71fc768aa4b2529556eec8a2cf93e213"
     },
     {
       "id": "black-and-white-cat",
       "name": "Black and White Cat",
       "description": "A cute black and white cat with playful animations and a unique coat.",
       "file": "black-and-white-cat.zip",
-      "sha256": "503c76b27e343e548b4857aaa00c380d48b45ee93a3688d0a78d6565783dbca3"
+      "sha256": "fc4e6bb00c724afb33fb739772725f9235612b9f37627841d3285fa8b7f9c3b8"
     }
   ]
 }
