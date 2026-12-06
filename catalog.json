@@ -20,14 +20,14 @@
       "name": "Black Cat",
       "description": "A sleek black cat with green eyes and all original animations.",
       "file": "black-cat.zip",
-      "sha256": "9db0f5f148d4d5cf07fa8f2f7ceacf90b5255c1e1cd24cdb49a15872fe307025"
+      "sha256": "5bde4f29d08f7b2477f1db97a85ed541f88b741bc27367762991d8627091d02d"
     },
     {
       "id": "orange-cat",
       "name": "Orange Cat",
       "description": "A warm ginger tabby with golden eyes and all original animations.",
       "file": "orange-cat.zip",
-      "sha256": "3cc99399017ea9028ece043d202bb9d9677d9c876c7494d7af0028b24e80cf99"
+      "sha256": "0fc30972f31534bd6641c97fadd2438c6ddb79bbe68d022b9fe03027aff623e8"
     }
   ]
 }
